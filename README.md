@@ -56,11 +56,15 @@ Let's build something amazing together!
 - 💬 **Telegram:** [@BasharSE2005](https://t.me/BasharSE2005)
 - 👥 **Facebook:** [Bashar Natheer Almikhlafi](https://www.facebook.com/profile.php?id=100078188296968&mibextid=ZbWKwL)
 
-
+<!--
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/basharNatheerAli/basharNatheerAli/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/basharNatheerAli/basharNatheerAli/output/github-snake.svg" />
   <img alt="Snake animation" src="https://raw.githubusercontent.com/basharNatheerAli/basharNatheerAli/output/github-snake.svg" />
 </picture>
+-->
 
 ![Pacman Animation](https://raw.githubusercontent.com/basharNatheerAli/basharNatheerAli/output/pacman-contribution-graph.svg)
+
+
+![](./profile-3d-contrib/profile-gitblock.svg)
