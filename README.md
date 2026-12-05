@@ -62,3 +62,5 @@ Let's build something amazing together!
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/basharNatheerAli/basharNatheerAli/output/github-snake.svg" />
   <img alt="Snake animation" src="https://raw.githubusercontent.com/basharNatheerAli/basharNatheerAli/output/github-snake.svg" />
 </picture>
+
+![Pacman Animation](https://raw.githubusercontent.com/basharNatheerAli/basharNatheerAli/output/pacman-contribution-graph.svg)
