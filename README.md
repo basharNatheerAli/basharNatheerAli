@@ -64,7 +64,7 @@ Let's build something amazing together!
 </picture>
 -->
 
-![Pacman Animation](https://raw.githubusercontent.com/basharNatheerAli/basharNatheerAli/output/pacman-contribution-graph.svg)
+![Pacman Animation](https://raw.githubusercontent.com/basharNatheerAli/basharNatheerAli/pacman-output/pacman-contribution-graph.svg)
 
 
 
