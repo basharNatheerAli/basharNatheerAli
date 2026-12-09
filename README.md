@@ -1,6 +1,6 @@
 # Hi 👋🏻, I'm Bashar Natheer
 
-### 🛠️ Software Engineer | Full-Stack & UI/UX Developer
+### 🛠️ Software Engineer | Full-Stack & UI/UX Developer 
 
 Welcome to my digital space! I am a passionate Software Engineering student at **Taiz University**, dedicated to building robust applications, solving complex problems, and designing seamless user experiences.
 
