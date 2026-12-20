@@ -67,8 +67,6 @@ Welcome to my digital space! I am a Software Engineering student (with a seconda
 
 ---
 
----
-
 ### 📬 Connect with Me
 
 Let's build something amazing together!
