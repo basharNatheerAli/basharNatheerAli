@@ -61,7 +61,7 @@ Welcome to my digital space! I am a Software Engineering student (with a seconda
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=basharNatheerAli&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -74,6 +74,8 @@ Let's build something amazing together!
 
 - 💬 **Telegram:** [@BasharSE2005](https://t.me/BasharSE2005)
 - 👥 **Facebook:** [Bashar Natheer Almikhlafi](https://www.facebook.com/profile.php?id=100078188296968&mibextid=ZbWKwL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bashar-natheer)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967737530781)
 
 <!--
 <picture>
