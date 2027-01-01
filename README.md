@@ -52,6 +52,7 @@ Welcome to my digital space! I am a Software Engineering student (with a seconda
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white)
 ![Microsoft Project](https://img.shields.io/badge/Microsoft%20Project-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
+
 ---
 
 ### 📊 GitHub Stats
